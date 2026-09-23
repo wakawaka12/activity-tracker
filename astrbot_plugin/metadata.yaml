@@ -1,0 +1,11 @@
+name: astrbot_plugin_activity_tracker
+display_name: 本地活动追踪播报
+desc: 把本地 ActivityTracker 的活动状态、番茄钟专注、离开提醒播报到 QQ 群。支持状态查询、加油互动、每日战报。
+version: 0.1.0
+author: local
+repo: ""
+astrbot_version: ">=4.0.0"
+tags:
+  - 效率
+  - 时间追踪
+  - 专注

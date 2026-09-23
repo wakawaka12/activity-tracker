@@ -1,0 +1,176 @@
+{
+  "server_url": {
+    "description": "状态服务地址",
+    "type": "string",
+    "hint": "必填项-本地 ActivityTracker 上报的状态服务地址，如 http://your-server:8765",
+    "default": ""
+  },
+  "server_token": {
+    "description": "状态服务 Token",
+    "type": "string",
+    "hint": "必填项-与 state_server.py 启动时的 --token 一致",
+    "default": ""
+  },
+  "nickname": {
+    "description": "被追踪者的显示名",
+    "type": "string",
+    "hint": "播报文案里用，如「阿猫 开始写代码了」",
+    "default": "主人"
+  },
+  "enabled": {
+    "description": "主动播报总开关",
+    "type": "bool",
+    "hint": "关闭后只保留群友查询/加油指令，不主动往群里推消息",
+    "default": true
+  },
+  "poll_interval": {
+    "description": "轮询间隔（秒）",
+    "type": "int",
+    "hint": "每隔多少秒查一次状态服务，建议 15~30 秒",
+    "default": 20
+  },
+  "card_enabled": {
+    "description": "事件播报用卡片图片",
+    "type": "bool",
+    "hint": "专注开始/完成、每日战报、状态变化用卡片；关掉则全部用文字",
+    "default": true
+  },
+  "font_path": {
+    "description": "卡片中文字体路径",
+    "type": "string",
+    "hint": "留空自动查找（插件 assets/fonts → 现有插件字体包 → 系统字体）；找不到会自动退回文字播报",
+    "default": ""
+  },
+  "owner_qq": {
+    "description": "被追踪者的 QQ 号",
+    "type": "string",
+    "hint": "填了才能在「专注时被 @ 」自动挡：回复“正在专注，稍后回复你”",
+    "default": ""
+  },
+  "allowed_categories": {
+    "description": "允许播报的状态类别白名单",
+    "type": "string",
+    "hint": "逗号分隔，留空=全部允许；例如 coding,writing,reading",
+    "default": ""
+  },
+  "bc_status": {
+    "description": "播报：状态变化",
+    "type": "bool",
+    "hint": "切换应用/类别并稳定后播报",
+    "default": true
+  },
+  "bc_afk": {
+    "description": "播报：离开 / 回来",
+    "type": "bool",
+    "hint": "离开超过阈值才播报，回来时一并汇报离开了多久",
+    "default": true
+  },
+  "bc_pomodoro": {
+    "description": "播报：番茄钟开始 / 完成",
+    "type": "bool",
+    "hint": "立即播报，走卡片",
+    "default": true
+  },
+  "bc_long_work": {
+    "description": "播报：连续工作关怀",
+    "type": "bool",
+    "hint": "连续工作超过阈值提醒休息",
+    "default": true
+  },
+  "bc_rapid": {
+    "description": "播报：切窗口频繁吐槽",
+    "type": "bool",
+    "hint": "短时间内疯狂切窗口时吐槽一句",
+    "default": true
+  },
+  "bc_daily": {
+    "description": "播报：每日战报",
+    "type": "bool",
+    "hint": "每天定时推一份今日专注总结",
+    "default": true
+  },
+  "status_min_duration_minutes": {
+    "description": "状态播报：最短持续时间（分钟）",
+    "type": "int",
+    "hint": "状态持续超过这个时长才值得播，避免频繁刷屏",
+    "default": 5
+  },
+  "status_min_interval_minutes": {
+    "description": "状态播报：最小间隔（分钟）",
+    "type": "int",
+    "hint": "两条状态播报之间至少隔这么久",
+    "default": 10
+  },
+  "status_max_per_hour": {
+    "description": "状态播报：每小时上限（条）",
+    "type": "int",
+    "hint": "超过就静默，防止刷屏",
+    "default": 6
+  },
+  "afk_min_minutes": {
+    "description": "离开播报：最短离开时长（分钟）",
+    "type": "int",
+    "hint": "离开时间太短不打扰群里",
+    "default": 15
+  },
+  "long_work_hours": {
+    "description": "关怀播报：连续工作阈值（小时）",
+    "type": "int",
+    "hint": "连续工作超过这个时长提醒起来走走",
+    "default": 3
+  },
+  "long_work_interval_minutes": {
+    "description": "关怀播报：最小间隔（分钟）",
+    "type": "int",
+    "hint": "两条关怀之间的最小间隔",
+    "default": 60
+  },
+  "rapid_window_minutes": {
+    "description": "吐槽播报：统计窗口（分钟）",
+    "type": "int",
+    "hint": "在这个时间窗口内统计窗口切换次数",
+    "default": 10
+  },
+  "rapid_count": {
+    "description": "吐槽播报：切换次数阈值",
+    "type": "int",
+    "hint": "窗口内切换超过这个次数就吐槽一句",
+    "default": 20
+  },
+  "rapid_interval_minutes": {
+    "description": "吐槽播报：最小间隔（分钟）",
+    "type": "int",
+    "hint": "两条吐槽之间的最小间隔",
+    "default": 30
+  },
+  "daily_hour": {
+    "description": "每日战报：小时",
+    "type": "int",
+    "hint": "每天几点推今日战报（24 小时制）",
+    "default": 22
+  },
+  "daily_minute": {
+    "description": "每日战报：分钟",
+    "type": "int",
+    "hint": "每日战报的分钟数",
+    "default": 0
+  },
+  "interact_query": {
+    "description": "互动：允许群友查询状态",
+    "type": "bool",
+    "hint": "群友发「在干嘛」时回应当前状态",
+    "default": true
+  },
+  "interact_cheer": {
+    "description": "互动：允许群友发加油",
+    "type": "bool",
+    "hint": "群友发「加油」时转达到本地桌面通知",
+    "default": true
+  },
+  "interact_focus_reply": {
+    "description": "互动：专注时被 @ 自动挡",
+    "type": "bool",
+    "hint": "需要填 owner_qq；番茄钟进行中时被 @ 会自动回复稍后处理",
+    "default": true
+  }
+}

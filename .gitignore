@@ -1,0 +1,33 @@
+# ── 运行时数据（含个人活动记录与密钥，绝不提交）──
+activity.db
+activity.db-wal
+activity.db-shm
+*.db
+*.db-wal
+*.db-shm
+tracker_config.json
+state.json
+server_token.txt
+*.log
+
+# ── 构建产物 ──
+dist/
+build/
+_build/
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+*.ico
+
+# ── 卡片缓存与截图 ──
+cards/
+*.png
+*.jpg
+
+# ── 编辑器 / 系统 ──
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
