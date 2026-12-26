@@ -1,0 +1,14 @@
+# 统一换行符：Python 代码在 Linux 上跑，必须是 LF
+* text=auto eol=lf
+
+# Windows 脚本保持 CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制
+*.exe binary
+*.ico binary
+*.png binary
+*.ttf binary
+*.otf binary

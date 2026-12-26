@@ -2,7 +2,7 @@
 """
 ActivityTracker 状态服务
 
-职责：接收本地上报 → 存 SQLite + 维护内存态 → 供 NoneBot 插件查询 / 下发指令
+职责：接收本地上报 → 存 SQLite + 维护内存态 → 供 AstrBot 插件查询 / 下发指令
 
 零依赖：只用 Python 标准库，服务器上不用装任何东西。
 
